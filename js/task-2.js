@@ -1,5 +1,5 @@
 const getUsersWithFriend = (users, friendName) =>
-  users.fiiter(user => user.ftiends.includes(friendName));
+  users.filter(user => user.friends.includes(friendName));
 
 
 console.log(getUsersWithFriend(allUsers, "Briana Decker")); 
